@@ -5,9 +5,14 @@ Lok is an object-oriented programming language, designed like C++ with different
 # Key differences between C++ and Lok
 ## Syntactic
 * All type and namespace names have to be included in angle brackets <>
+* Most parentheses () have been replaced with square brackets []
+* Square brackets around `if`, `for`, `rpt`, and `while` have been made optional
+* In variable declarations and type casts, types go after the variable name
+* The `auto` type has been replaced with empty angle brackets `<>`
+* Constructor definitions begin with `new` instead of the type name
 
 ## Functional
-* No `#include "file.h"`. All files are sources and link between each other by default.
+* No headers. All files are sources and it's possible to load symbols from other sources using `load "file name or id"
 * No pointers. Memory stored on the heap acts like `std::shared_ptr`.
 * Classes and structs have more difference than access modifiers; it changes the default memory allocation
   * Classes are allocated on the heap and passed by reference
